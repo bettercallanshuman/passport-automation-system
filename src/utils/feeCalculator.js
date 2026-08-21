@@ -1,0 +1,1 @@
+export function calculateFee({type='Fresh Passport', applicant='Adult', booklet='36 pages', mode='Normal'}) { const base=applicant==='Minor'?1000:1500; const pages=booklet==='60 pages'?500:0; const reissue=type==='Re-issue of Passport'?200:0; const tatkaal=mode==='Tatkaal'?2000:0; return {base, additional:pages+reissue, tatkaal, total:base+pages+reissue+tatkaal}; }
